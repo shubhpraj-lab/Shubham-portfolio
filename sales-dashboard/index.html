@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <aside class="sidebar">
+            <h2>NEXORA<span>.</span></h2>
+            <p class="side-label">MENU</p>
+            <a class="active" href="#">Dashboard</a>
+            <a href="#sales">Sales Reports</a>
+            <a href="#products">Products</a>
+            <a href="#regions">Regions</a>
+            <p class="sidebar-footer">Analytics Demo Project</p>
+        </aside>
+
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <p class="eyebrow">BUSINESS INTELLIGENCE</p>
+                    <h1>Sales Dashboard</h1>
+                    <p class="subtitle">Monitor your business performance</p>
+                </div>
+
+                <select id="periodFilter">
+                    <option value="all">All Months</option>
+                    <option value="first">January – March</option>
+                    <option value="second">April – June</option>
+                </select>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <p>Total Revenue</p>
+                    <h2 id="revenue">₹0</h2>
+                    <span>Demo data</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Total Orders</p>
+                    <h2 id="orders">0</h2>
+                    <span>Demo data</span>
+                </div>
+
+                <div class="stat-card">
+                    <p>Average Order Value</p>
+                    <h2 id="average">₹0</h2>
+                    <span>Demo data</span>
+                </div>
+            </section>
+
+            <section class="panel" id="sales">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Monthly Revenue</h2>
+                        <p>Sales performance overview</p>
+                    </div>
+                </div>
+                <div class="chart" id="salesChart"></div>
+                <div class="chart-labels" id="chartLabels"></div>
+            </section>
+
+            <section class="bottom-grid">
+
+                <div class="panel" id="products">
+                    <h2>Top Products</h2>
+                    <p class="panel-subtitle">Revenue by product</p>
+                    <div id="productList"></div>
+                </div>
+
+                <div class="panel" id="regions">
+                    <h2>Regional Sales</h2>
+                    <p class="panel-subtitle">Revenue by region</p>
+                    <div id="regionList"></div>
+                </div>
+
+            </section>
+
+            <footer>
+                Sales Analytics Dashboard · Built with HTML, CSS & JavaScript
+                <br>All figures are fictional sample data.
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
